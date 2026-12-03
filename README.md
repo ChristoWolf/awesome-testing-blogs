@@ -79,6 +79,7 @@ Last but not least, here are some other blogs that did not fit well into any of 
 - [Satisfice:](https://satisfice.com/blog/) A blog about software testing and quality with a huge catalog of selectable categories.
 - [Software Testing Magazine:](https://www.softwaretestingmagazine.com/) Contains articles about a multitude of easily filterable topics.
 - [Software Testing Weekly:](https://softwaretestingweekly.com/) Weekly aggregation of curated blog posts related to various topics which can be easily consumed via newsletter.
+- [TesterPath:](https://testerpath.com/) Practical software testing guides for freshers and working testers, with free QA templates, checklists and cheat sheets.
 - [Testhouse Blogs:](https://www.testhouse.net/blogs/) Blog posts with strong focus on test management and QA.
 - [Testing with Marie:](https://www.testingwithmarie.com/posts) Covers various testing topics. Notable are the recurring "Month in Review" posts.
 - [The Green Report:](https://www.thegreenreport.blog/) A varied blog about quality assurance and software testing in particular.
