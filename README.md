@@ -48,6 +48,7 @@ Look here for more in-depth blogs and articles on test engineering and design.
 - [David Burns - AutomatedTester:](https://www.theautomatedtester.co.uk/blog/) Blog about test automation and related design specifics.
 - [David Mello - Software Testing:](https://www.davidmello.com/software-testing) Hands on application, tips and practical solutions for software testing.
 - [On Test Automation:](https://www.ontestautomation.com/blog/) Focuses on test automation and API testing.
+- [ProofSkiff Field Notes:](https://proofskiff.com/field-notes/) Practical checkout QA guides with worked examples for tax, discounts, refunds, renewals, inventory, webhooks, and release decisions.
 - [TestProject Test Automation Blog:](https://blog.testproject.io/) Another one with focus on automated E2E and API testing.
 - [Keploy Blog:](https://keploy.io/blog/community) Blog posts on API testing, regression testing, and test automation, including a guide to regression testing techniques and best practices.
 - [Testland:](https://testland.io/blog) Practical guides on test automation, flaky tests, Playwright and AI coding agents for QA, plus QA news briefs.
