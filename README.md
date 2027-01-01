@@ -78,6 +78,7 @@ Last but not least, here are some other blogs that did not fit well into any of 
 - [Huddle blog:](https://huddle.eurostarsoftwaretesting.com/blog/) Another blog offering posts about various topics.
 - [Ministry of Testing:](https://www.ministryoftesting.com/dojo/articles) Extensive collection of articles related to various software testing topics.
 - [Satisfice:](https://satisfice.com/blog/) A blog about software testing and quality with a huge catalog of selectable categories.
+- [SDETdojo:](https://sdetdojo.in/) Free SDET and QA knowledge hub with 501 guides covering Playwright, Selenium, REST Assured, SQL, k6, JMeter, and testing theory, plus 17 zero login offline browser QA tools.
 - [Software Testing Magazine:](https://www.softwaretestingmagazine.com/) Contains articles about a multitude of easily filterable topics.
 - [Software Testing Weekly:](https://softwaretestingweekly.com/) Weekly aggregation of curated blog posts related to various topics which can be easily consumed via newsletter.
 - [Testhouse Blogs:](https://www.testhouse.net/blogs/) Blog posts with strong focus on test management and QA.
